@@ -25,14 +25,14 @@ const Services = () => {
                 <div className="row">
                     {services.map((service, index) => (
                         <div className="col-md-4 text-center d-flex" data-aos="fade-up" data-aos-delay={index * 100} key={index}>
-                            <a href="#" className="services-1">
+                            <div className="services-1">
                                 <span className="icon">
                                     <i className={service.icon}></i>
                                 </span>
                                 <div className="desc">
                                     <h3 className="mb-5">{service.title}</h3>
                                 </div>
-                            </a>
+                            </div>
                         </div>
                     ))}
                 </div>

@@ -38,12 +38,12 @@ const Footer = () => {
                         <div className="ftco-footer-widget mb-4">
                             <h2 className="ftco-heading-2">Services</h2>
                             <ul className="list-unstyled">
-                                <li><a href="#"><span className="icon-long-arrow-right mr-2"></span>Web Development</a></li>
-                                <li><a href="#"><span className="icon-long-arrow-right mr-2"></span>Full Stack Development</a></li>
-                                <li><a href="#"><span className="icon-long-arrow-right mr-2"></span>API Development</a></li>
-                                <li><a href="#"><span className="icon-long-arrow-right mr-2"></span>Real-time Applications</a></li>
-                                <li><a href="#"><span className="icon-long-arrow-right mr-2"></span>Payment Integration</a></li>
-                                <li><a href="#"><span className="icon-long-arrow-right mr-2"></span>E-commerce Solutions</a></li>
+                                <li><a href="#services-section"><span className="icon-long-arrow-right mr-2"></span>Web Development</a></li>
+                                <li><a href="#services-section"><span className="icon-long-arrow-right mr-2"></span>Full Stack Development</a></li>
+                                <li><a href="#services-section"><span className="icon-long-arrow-right mr-2"></span>API Development</a></li>
+                                <li><a href="#services-section"><span className="icon-long-arrow-right mr-2"></span>Real-time Applications</a></li>
+                                <li><a href="#services-section"><span className="icon-long-arrow-right mr-2"></span>Payment Integration</a></li>
+                                <li><a href="#services-section"><span className="icon-long-arrow-right mr-2"></span>E-commerce Solutions</a></li>
                             </ul>
                         </div>
                     </div>
@@ -53,8 +53,8 @@ const Footer = () => {
                             <div className="block-23 mb-3">
                                 <ul>
                                     <li><span className="icon icon-map-marker"></span><span className="text">Sector 21-B, Chandigarh</span></li>
-                                    <li><a href="#"><span className="icon icon-phone"></span><span className="text">+91 95924 07801</span></a></li>
-                                    <li><a href="#"><span className="icon icon-envelope"></span><span className="text">sahil021mohammad@gmail.com</span></a></li>
+                                    <li><a href="tel:+919592407801"><span className="icon icon-phone"></span><span className="text">+91 95924 07801</span></a></li>
+                                    <li><a href="mailto:sahil021mohammad@gmail.com"><span className="icon icon-envelope"></span><span className="text">sahil021mohammad@gmail.com</span></a></li>
                                 </ul>
                             </div>
                         </div>

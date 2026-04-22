@@ -20,7 +20,7 @@ const Projects = () => {
                         <div className="project img ftco-animate d-flex justify-content-center align-items-center" style={{ backgroundImage: 'url(/images/project-1.png)', cursor: 'pointer' }} data-aos="fade-up" onClick={() => setSelectedImage('/images/project-1.png')}>
                             <div className="overlay"></div>
                             <div className="text text-center p-4">
-                                <h3><a href="#" onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}>Bamigbe | Car Rental & Delivery Platform</a></h3>
+                                <h3><span>Bamigbe | Car Rental & Delivery Platform</span></h3>
                                 <span>Built Node.js + PostgreSQL APIs and React admin panel. Added real-time tracking with Socket.io.</span>
                             </div>
                         </div>
@@ -29,7 +29,7 @@ const Projects = () => {
                         <div className="project img ftco-animate d-flex justify-content-center align-items-center" style={{ backgroundImage: 'url(/images/project-2.png)', cursor: 'pointer' }} data-aos="fade-up" onClick={() => setSelectedImage('/images/project-2.png')}>
                             <div className="overlay"></div>
                             <div className="text text-center p-4">
-                                <h3><a href="#" onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}>Chowtrux | Food Truck Platform</a></h3>
+                                <h3><span>Chowtrux | Food Truck Platform</span></h3>
                                 <span>Developed Laravel + MySQL APIs. Managed roles, trucks, and locations; integrated Authorize.net.</span>
                             </div>
                         </div>
@@ -39,7 +39,7 @@ const Projects = () => {
                         <div className="project img ftco-animate d-flex justify-content-center align-items-center" style={{ backgroundImage: 'url(/images/project-3.png)', cursor: 'pointer' }} data-aos="fade-up" onClick={() => setSelectedImage('/images/project-3.png')}>
                             <div className="overlay"></div>
                             <div className="text text-center p-4">
-                                <h3><a href="#" onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}>250 POS | E-commerce Platform</a></h3>
+                                <h3><span>250 POS | E-commerce Platform</span></h3>
                                 <span>Created Laravel APIs, admin & vendor panels. Multi-store shopping with Mobile money+card payments.</span>
                             </div>
                         </div>
@@ -47,7 +47,7 @@ const Projects = () => {
                         <div className="project img ftco-animate d-flex justify-content-center align-items-center" style={{ backgroundImage: 'url(/images/project-4.png)', cursor: 'pointer' }} data-aos="fade-up" onClick={() => setSelectedImage('/images/project-4.png')}>
                             <div className="overlay"></div>
                             <div className="text text-center p-4">
-                                <h3><a href="#" onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}>AOR</a></h3>
+                                <h3><span>AOR</span></h3>
                                 <span>
                                     Developed an employee communication app for AucklandOneRail with real-time updates, announcements, schedules, and operational information.
                                 </span>
@@ -60,7 +60,7 @@ const Projects = () => {
                                 <div className="project img ftco-animate d-flex justify-content-center align-items-center" style={{ backgroundImage: 'url(/images/project-5.png)', cursor: 'pointer' }} data-aos="fade-up" onClick={() => setSelectedImage('/images/project-5.png')}>
                                     <div className="overlay"></div>
                                     <div className="text text-center p-4">
-                                        <h3><a href="#" onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}>WinWin</a></h3>
+                                        <h3><span>WinWin</span></h3>
                                         <span>
                                             Built Node.js and MySQL APIs and a React admin panel. Added multi-language support and Stripe payments.
                                         </span>
@@ -71,7 +71,7 @@ const Projects = () => {
                                 <div className="project img ftco-animate d-flex justify-content-center align-items-center" style={{ backgroundImage: 'url(/images/project-6.png)', cursor: 'pointer' }} data-aos="fade-up" onClick={() => setSelectedImage('/images/project-6.png')}>
                                     <div className="overlay"></div>
                                     <div className="text text-center p-4">
-                                        <h3><a href="#" onClick={(e) => { e.preventDefault(); e.stopPropagation(); }}>Heimlu | Real Estate Platform</a></h3>
+                                        <h3><span>Heimlu | Real Estate Platform</span></h3>
                                         <span>Built Node.js + PostgreSQL APIs and React admin panel. Added metro railway line and more filters with Socket.io.</span>
                                     </div>
                                 </div>
